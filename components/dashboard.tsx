@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+// import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import {
@@ -27,12 +27,23 @@ import Link from "next/link"
 import type { FarmerData } from "@/lib/auth"
 import { useLanguage } from "@/lib/language-context"
 
+import { animalStore } from "@/lib/animal"
+import { auth } from "@/lib/auth"
+
+import { useEffect, useState } from "react"
+
+
+
+
+
 interface DashboardProps {
   onLogout: () => void
   farmerData: FarmerData
 }
-
 export function Dashboard({ onLogout, farmerData }: DashboardProps) {
+
+  // const farmerData = auth.getFarmerData()
+  const [animals, setAnimals] = useState([])
   const { t } = useLanguage()
   const [showScanDialog, setShowScanDialog] = useState(false)
   const [showVetAssistant, setShowVetAssistant] = useState(false)
@@ -190,7 +201,7 @@ export function Dashboard({ onLogout, farmerData }: DashboardProps) {
       ownerPhone: farmerData.mobile,
       location: `${farmerData.village}, ${farmerData.district}`,
       weight: "38 kg",
-      photo: "/beetal-goat.jpg",
+      photo: "/Beetal-Goat-Information-Guide3-1024x683.jpg",
     },
     {
       rfid: "IND001H789",

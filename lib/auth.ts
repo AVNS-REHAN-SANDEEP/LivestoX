@@ -3,6 +3,7 @@
 export interface FarmerData {
   name: string
   mobile: string
+  password: string
   village: string
   district: string
   state: string
@@ -18,7 +19,31 @@ export const auth = {
       localStorage.setItem(AUTH_KEY, "true")
       localStorage.setItem(FARMER_KEY, JSON.stringify(farmerData))
     }
-  },
+  }, 
+
+  register: (farmerData: FarmerData) => {
+  if (typeof window !== "undefined") {
+    localStorage.setItem(FARMER_KEY, JSON.stringify(farmerData))
+  }
+},
+
+
+//   login: (mobile: string, password: string): boolean => {
+//   if (typeof window === "undefined") return false
+
+//   const saved = localStorage.getItem(FARMER_KEY)
+//   if (!saved) return false
+
+//   const farmer = JSON.parse(saved)
+
+//   if (farmer.mobile === mobile && farmer.password === password) {
+//     localStorage.setItem(AUTH_KEY, "true")
+//     return true
+//   }
+
+//   return false
+// },
+
 
   logout: () => {
     if (typeof window !== "undefined") {
@@ -42,3 +67,5 @@ export const auth = {
     return null
   },
 }
+
+

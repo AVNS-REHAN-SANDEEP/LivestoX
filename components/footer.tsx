@@ -43,7 +43,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold text-gray-900 mb-4">{t("quickLinks")}</h3>
             <div className="space-y-2 text-sm">
-              <Link href="#" className="block text-gray-600 hover:text-blue-700 transition-colors">
+              <Link href="/privacy-policy" className="block text-gray-600 hover:text-blue-700 transition-colors">
                 {t("privacyPolicy")}
               </Link>
               <Link href="#" className="block text-gray-600 hover:text-blue-700 transition-colors">

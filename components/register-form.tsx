@@ -59,9 +59,16 @@ export function RegisterForm({ onBack, onRegister }: RegisterFormProps) {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-4 py-5 flex items-center gap-3">
-          <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center text-white shadow-md">
+          {/* <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-700 rounded-lg flex items-center justify-center text-white shadow-md">
             <Shield className="h-7 w-7" />
-          </div>
+          </div> */}  
+         < div className="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center bg-white border">
+  <img
+    src="/IMG-20251219-WA0005.jpg"
+    alt="NLHMS Logo"
+    className="w-full h-full object-cover"
+  />
+</div>
           <div>
             <h1 className="text-2xl font-bold text-gray-900">{t("systemName")}</h1>
             <p className="text-sm text-gray-600 mt-0.5">{t("systemNameHindi")}</p>

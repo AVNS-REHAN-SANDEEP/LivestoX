@@ -60,7 +60,7 @@ const IMPACT_STORIES = [
     outcome: "Saved",
     date: "15 Jan 2025",
     animalType: "Cow",
-    image: "/indian-gir-cow.jpg",
+    image: "/the-brown-cow-is-cleaning-the-calf-photo.jfif",
   },
   {
     titleKey: "successStory2Title",
@@ -69,7 +69,7 @@ const IMPACT_STORIES = [
     outcome: "Treated",
     date: "12 Jan 2025",
     animalType: "Buffalo",
-    image: "/murrah-buffalo.jpg",
+    image: "/08911e1851e6062ee7a6505375adca7d.jpg",
   },
   {
     titleKey: "successStory3Title",
@@ -78,7 +78,7 @@ const IMPACT_STORIES = [
     outcome: "Saved",
     date: "8 Jan 2025",
     animalType: "Goat",
-    image: "/sirohi-goat.jpg",
+    image: "/shutterstock-1079119412-goat-farming-1-a7j9r.avif",
   },
   {
     titleKey: "successStory4Title",
@@ -87,7 +87,7 @@ const IMPACT_STORIES = [
     outcome: "Monitored",
     date: "5 Jan 2025",
     animalType: "Cow",
-    image: "/sahiwal-cow.jpg",
+    image: "/Krishnayan-Gaushala-6-1140x666.png",
   },
 ]
 
@@ -123,7 +123,7 @@ const ROADMAP = [
   {
     title: "AI-based disease prediction",
     status: "In Development",
-    quarter: "Q2 2025",
+    quarter: "Q4 2025",
     department: "Ministry of Agriculture",
     description: "Advanced ML algorithms to predict disease outbreaks before symptoms appear",
     icon: "sparkles",
@@ -131,7 +131,7 @@ const ROADMAP = [
   {
     title: "Regional language voice assistant",
     status: "Planned",
-    quarter: "Q3 2025",
+    quarter: "Q4 2025",
     department: "Digital India Initiative",
     description: "Voice-enabled assistance in 22 Indian languages for farmers",
     icon: "network",
@@ -236,12 +236,21 @@ export function Home({ onGetStarted }: { onGetStarted: () => void }) {
         </div>
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-green-600 rounded-full flex items-center justify-center text-white font-bold">
+            {/* <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-green-600 rounded-full flex items-center justify-center text-white font-bold">
               <Shield className="h-6 w-6" />
-            </div>
-            <div>
+            </div> */} 
+
+            <div className="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center bg-white border">
+  <img
+    src="/IMG-20251219-WA0005.jpg"
+    alt="NLHMS Logo"
+    className="w-full h-full object-cover"
+  />
+</div>
+
+        <div>
               <h1 className="text-xl font-bold text-gray-900">National Livestock Health Monitoring System</h1>
-              <p className="text-sm text-gray-600">पशुधन स्वास्थ्य निगरानी प्रणाली</p>
+              <p className="text-sm text-gray-600">పశువుల ఆరోగ్య పర్యవేక్షణ వ్యవస్థ</p>
             </div>
           </div>
           <Button onClick={onGetStarted} className="bg-blue-600 hover:bg-blue-700">
